@@ -15,22 +15,29 @@ Creates a new instance of the `VirtualBackgroundVideoFilter`.
 
 ### Arguments
 
-- `options`: [`VirtualBackgroundVideoFilterOptions`](./VirtualBackgroundVideoFilterOptions) - Additional options
-  utilized for configuring a video filter.
+- `options`: [`VirtualBackgroundVideoFilterOptions`](./VirtualBackgroundVideoFilterOptions) - Additional optional
+  configuration used for setting up the video filter. If not provided, a new instance with default settings will be
+  used.
 
 ### Returns
 
-- `N/A`
+- [`VirtualBackgroundVideoFilter`](./VirtualBackgroundVideoFilter) - The created instance of
+  `VirtualBackgroundVideoFilter`.
 
 ### Example
 
 ```java
+// Retrieve an image from a URL and decode it into a Bitmap
 URL url = new URL("https://images.unsplash.com/photo-1558882224-dda166733046");
 Bitmap image = BitmapFactory.decodeStream(url.openConnection().getInputStream());
+
+// Create a VirtualBackgroundVideoFilterOptions object and set the virtual background image
 VirtualBackgroundVideoFilterOptions options = VirtualBackgroundVideoFilterOptions.builder()
         .mode(VideoFilterMode.VIRTUAL_BACKGROUND)
         .virtualBackground(image)
         .build();
+
+// Create the VirtualBackgroundVideoFilter object with created options
 VirtualBackgroundVideoFilter videoFilter = new VirtualBackgroundVideoFilter(options);
 ```
 
@@ -57,6 +64,9 @@ This method allows you to configure the video filter by specifying additional op
 ### Example
 
 ```java
+// Create a VirtualBackgroundVideoFilterOptions object with default values
 VirtualBackgroundVideoFilterOptions options = VirtualBackgroundVideoFilterOptions.builder().build();
+
+// Set created options on existing video filter object
 videoFilter.setOptions(options);
 ```
