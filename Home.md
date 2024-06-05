@@ -13,6 +13,6 @@ everything you need to start using these functionalities.
 
 Reference documentation is also available:
 
-- [VideoFilterMode](VideoFilterMode)
-- [VirtualBackgroundVideoFilterOptions](VirtualBackgroundVideoFilterOptions)
-- [VirtualBackgroundVideoFilter](VirtualBackgroundVideoFilter)
+- [RTCVideoFilterMode](RTCVideoFilterMode)
+- [RTCVideoFilterOptions](RTCVideoFilterOptions)
+- [RTCVideoFilter](RTCVideoFilter)

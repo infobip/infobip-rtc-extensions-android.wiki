@@ -4,6 +4,6 @@
 
 ## Reference documentation
 
-- [VideoFilterMode](VideoFilterMode)
-- [VirtualBackgroundVideoFilterOptions](VirtualBackgroundVideoFilterOptions)
-- [VirtualBackgroundVideoFilter](VirtualBackgroundVideoFilter)
+- [RTCVideoFilterMode](RTCVideoFilterMode)
+- [RTCVideoFilterOptions](RTCVideoFilterOptions)
+- [RTCVideoFilter](RTCVideoFilter)
